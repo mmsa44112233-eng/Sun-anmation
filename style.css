@@ -1,0 +1,30 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background-color: #6f231d;
+}
+.tt{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    background: linear-gradient(  to top,#210909,#6f231d, #bd3407, #fb710e );
+}
+.mr {
+    width: 120px;
+    height: 120px;
+    background: radial-gradient(circle, #fff200, #ffae00);
+    border-radius: 50%;
+    margin-bottom: 50px;
+    box-shadow: 0 0 40px #ffae00, 0 0 80px #ffae00, 0 0 120px #ffae00;
+    animation: moveSun 4s ease-in-out infinite alternate;
+}
+@keyframes moveSun {
+    0% {
+        transform: translateY(150px);
+    }
+    100% {
+        transform: translateY(-150px);
+    }
+}
